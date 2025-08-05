@@ -1,65 +1,148 @@
-# Next.js Blog Tutorial: Build SEO Optimized Personal Blog with Next.js, Contentlayer, and Tailwind CSS 🔥
+# Blog Cá Nhân - Duyệt Blog
 
-![GitHub stars](https://img.shields.io/github/stars/codebucks27/Nextjs-tailwindcss-blog-template?style=social&logo=ApacheSpark&label=Stars)&nbsp;&nbsp;
-![GitHub forks](https://img.shields.io/github/forks/codebucks27/Nextjs-tailwindcss-blog-template?style=social&logo=KashFlow&maxAge=3600)&nbsp;&nbsp;
-![Github Followers](https://img.shields.io/github/followers/codebucks27.svg?style=social&label=Follow)&nbsp;&nbsp;<br />
+Một blog cá nhân được xây dựng với Next.js, Tailwind CSS và Contentlayer để chia sẻ kiến thức về công nghệ, lập trình và những trải nghiệm trong cuộc sống.
 
-For Demo checkout following links👇: <br />
-[Nextjs Personal Blog Website](https://create-blog-with-nextjs.vercel.app/) <br />
+## 🚀 Tính năng
 
-Starter Code Files👇: <br />
-[Nextjs Personal Blog Website Starter Code](https://github.com/codebucks27/Nextjs-contentlayer-blog) <br />
+- **Responsive Design**: Giao diện đẹp mắt và tương thích với mọi thiết bị
+- **Dark/Light Mode**: Chế độ tối và sáng có thể chuyển đổi
+- **SEO Optimized**: Tối ưu hóa cho công cụ tìm kiếm
+- **Fast Performance**: Tốc độ tải trang nhanh
+- **MDX Support**: Hỗ trợ viết bài với Markdown và React components
+- **Category System**: Hệ thống phân loại bài viết
+- **Contact Form**: Form liên hệ tích hợp
+- **Social Media Integration**: Tích hợp mạng xã hội
 
-If you want to learn how to create it please follow below tutorial👇: <br />
-https://youtu.be/1QGLHOaRLwM <br />
-[![YouTube Video Views](https://img.shields.io/youtube/views/1QGLHOaRLwM?style=social)](https://youtu.be/1QGLHOaRLwM)<br />
+## 🛠️ Công nghệ sử dụng
+
+- **Next.js 14**: Framework React hiện đại
+- **Tailwind CSS**: Framework CSS utility-first
+- **Contentlayer**: CMS headless cho nội dung
+- **MDX**: Markdown với React components
+- **React Hook Form**: Quản lý form
+- **Framer Motion**: Animation
+
+## 📦 Cài đặt
+
+1. Clone repository:
+```bash
+git clone https://github.com/your-username/your-blog-repo.git
+cd your-blog-repo
+```
+
+2. Cài đặt dependencies:
+```bash
+npm install
+```
+
+3. Chạy development server:
+```bash
+npm run dev
+```
+
+4. Mở [http://localhost:3000](http://localhost:3000) trong trình duyệt
+
+## 📝 Cấu hình
+
+### 1. Cập nhật thông tin cá nhân
+
+Chỉnh sửa file `src/utils/siteMetaData.js`:
+
+```javascript
+const siteMetadata = {
+    title: 'Blog Cá Nhân - Chia sẻ kiến thức và trải nghiệm',
+    author: 'Tên của bạn',
+    headerTitle: 'Blog Cá Nhân',
+    description: 'Mô tả blog của bạn',
+    email: 'your-email@gmail.com',
+    github: 'https://github.com/your-username',
+    // ... các thông tin khác
+}
+```
+
+### 2. Thêm bài viết mới
+
+Tạo thư mục mới trong `content/blogs/` với cấu trúc:
+
+```
+content/blogs/ten-bai-viet/
+├── index.mdx
+└── image.jpg
+```
+
+### 3. Tùy chỉnh giao diện
+
+- **Logo**: Thay đổi file `public/profile-img.png`
+- **Colors**: Chỉnh sửa trong `tailwind.config.js`
+- **Fonts**: Thay đổi trong `src/app/layout.js`
+
+## 🎨 Tùy chỉnh
+
+### Thay đổi màu sắc
+
+Chỉnh sửa file `tailwind.config.js`:
+
+```javascript
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        dark: "#1C1C1C",
+        light: "#FCFCFC",
+        // Thêm màu sắc của bạn
+      }
+    }
+  }
+}
+```
+
+### Thêm trang mới
+
+1. Tạo file trong `src/app/`
+2. Export component mặc định
+3. Thêm route vào navigation
+
+## 📱 Responsive
+
+Blog được thiết kế responsive với breakpoints:
+- Mobile: < 640px
+- Tablet: 640px - 1024px  
+- Desktop: > 1024px
+
+## 🚀 Deployment
+
+### Vercel (Khuyến nghị)
+
+1. Push code lên GitHub
+2. Kết nối với Vercel
+3. Deploy tự động
+
+### Netlify
+
+1. Build project: `npm run build`
+2. Upload thư mục `out/` lên Netlify
+
+## 📄 License
+
+MIT License - xem file [LICENSE](LICENSE) để biết thêm chi tiết.
+
+## 🤝 Đóng góp
+
+Mọi đóng góp đều được chào đón! Hãy:
+
+1. Fork project
+2. Tạo feature branch
+3. Commit changes
+4. Push to branch
+5. Tạo Pull Request
+
+## 📞 Liên hệ
+
+- Email: your-email@gmail.com
+- GitHub: [@your-username](https://github.com/your-username)
+- LinkedIn: [Your Name](https://linkedin.com/in/your-profile)
 
 ---
-✨ Checkout my brand new Saas application -> [AI Headshot Generator](https://www.smartheadshots.ai)
 
----
-
-Checkout My Personal blog: [DevDreaming](https://devdreaming.com/)<br />
-
----
->### NOTE: In the youtube tutorial I have used contentlayer for the markdown files. Since contentlayer is not actively maintained, I have switched to [Velite.js](https://velite.js.org/) for the markdown files. If you want to checkout the contentlayer please switch to the [contentlayer](https://github.com/codebucks27/Nextjs-tailwindcss-blog-template/tree/Contentlayer) branch.
----
-
-### ⭐DO NOT FORGET TO STAR THIS REPO⭐
-
-### Images of The Portfolio Website:
-
-#### Home
-![Nextjs Personal Blog Website](https://github.com/codebucks27/Nextjs-contentlayer-blog/blob/main/project%20images/Home-Big.png?raw=true)
-
-#### About
-![Nextjs Personal Blog Website About Page](https://github.com/codebucks27/Nextjs-contentlayer-blog/blob/main/project%20images/About-Big.png?raw=true)
-
-#### Contact
-![Next.js Personal Blog Website Contact Page](https://github.com/codebucks27/Nextjs-contentlayer-blog/blob/main/project%20images/Cotnact-Big.png?raw=true)
-
-For more Images please check the [project images](https://github.com/codebucks27/Nextjs-contentlayer-blog/tree/main/project%20images) folder from this repo or check the demo link. 
-
-### Resources Used in This Project
-
-- Character image in the About page created by using [Bing Search[(https://www.bing.com/).
-- Lottie animation in the contact page: [from here](https://lottiefiles.com/animations/sloth-meditate-SzNofNFhYY)
-- Fonts from https://fonts.google.com/ <br />
-- Icons from https://iconify.design/ <br />
-
-### All the images used in the blogs:
-- Photo by <a href="https://unsplash.com/@kmuza?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Carlos Muza</a> on <a href="https://unsplash.com/photos/hpjSkU2UYSU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-- Photo by <a href="https://unsplash.com/@marvelous?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Marvin Meyer</a> on <a href="https://unsplash.com/photos/SYTO3xs06fU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-- Photo by <a href="https://unsplash.com/@pinjasaur?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Paul Esch-Laurent</a> on <a href="https://unsplash.com/photos/oZMUrWFHOB4?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-- Photo by <a href="https://unsplash.com/@kellysikkema?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Kelly Sikkema</a> on <a href="https://unsplash.com/photos/-1_RZL8BGBM?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-- Photo by <a href="https://unsplash.com/@laurenmancke?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Lauren Mancke</a> on <a href="https://unsplash.com/photos/aOC7TSLb1o8?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-- Photo by <a href="https://unsplash.com/@lucabravo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Luca Bravo</a> on <a href="https://unsplash.com/photos/XJXWbfSo2f0?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-- Photo by <a href="https://unsplash.com/@wocintechchat?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Christina @ wocintechchat.com</a> on <a href="https://unsplash.com/photos/OtHEYbQXLFU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-- Photo by <a href="https://unsplash.com/@cdx2?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">C D-X</a> on <a href="https://unsplash.com/photos/PDX_a_82obo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-- Photo by <a href="https://unsplash.com/@charlesdeluvio?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">charlesdeluvio</a> on <a href="https://unsplash.com/photos/cZr2sgaxy3Q?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-- Photo by <a href="https://unsplash.com/@emilep?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Emile Perron</a> on <a href="https://unsplash.com/photos/xrVDYZRGdw4?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-- Photo by <a href="https://unsplash.com/@synkevych?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Roman Synkevych</a> on <a href="https://unsplash.com/photos/vXInUOv1n84?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-
-
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Được tạo với ❤️ bởi [Duyệt](https://github.com/your-username)
 

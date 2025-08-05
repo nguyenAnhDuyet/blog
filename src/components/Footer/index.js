@@ -17,11 +17,10 @@ const Footer = () => {
   return (
     <footer className="mt-16 rounded-2xl bg-dark dark:bg-accentDark/90 m-2 sm:m-10 flex flex-col items-center text-light dark:text-dark">
       <h3 className="mt-16 font-medium dark:font-bold text-center capitalize text-2xl sm:text-3xl lg:text-4xl px-4">
-        Interesting Stories | Updates | Guides
+        Những câu chuyện thú vị | Cập nhật | Hướng dẫn
       </h3>
       <p className="mt-5 px-4 text-center w-full sm:w-3/5 font-light dark:font-medium text-sm sm:text-base">
-        Subscribe to learn about new technology and updates. Join over 5000+
-        members community to stay up to date with latest news.
+        Đăng ký để nhận thông tin về công nghệ mới và cập nhật. Tham gia cộng đồng hơn 5000+ thành viên để luôn cập nhật tin tức mới nhất.
       </p>
 
       <form
@@ -30,13 +29,14 @@ const Footer = () => {
       >
         <input
           type="email"
-          placeholder="Enter your email"
+          placeholder="Nhập email của bạn"
           {...register("email", { required: true, maxLength: 80 })}
           className="w-full bg-transparent pl-2 sm:pl-0 text-dark focus:border-dark focus:ring-0 border-0 border-b mr-2 pb-1"
         />
 
         <input
           type="submit"
+          value="Đăng ký"
           className="bg-dark text-light dark:text-dark dark:bg-light cursor-pointer font-medium rounded px-3 sm:px-5 py-1"
         />
       </form>
@@ -81,7 +81,7 @@ const Footer = () => {
 
       <div className="w-full  mt-16 md:mt-24 relative font-medium border-t border-solid border-light py-6 px-8 flex  flex-col md:flex-row items-center justify-between">
         <span className="text-center">
-          &copy;2023 CodeBucks. All rights reserved.
+          &copy;2024 Duyệt Blog. Tất cả quyền được bảo lưu.
         </span>
         <Link
           href="/sitemap.xml"
@@ -90,9 +90,9 @@ const Footer = () => {
           sitemap.xml
         </Link>
         <div className="text-center">
-          Made with &hearts; by{" "}
-          <a href="https://devdreaming.com" className="underline" target="_blank">
-            CodeBucks
+          Được tạo với &hearts; bởi{" "}
+          <a href="#" className="underline" target="_blank">
+            Duyệt
           </a>
         </div>
       </div>

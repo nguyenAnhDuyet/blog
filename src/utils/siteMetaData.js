@@ -1,22 +1,22 @@
 // please update required information
 const siteMetadata = {
-    title: 'Next.js Blog With Tailwind CSS and Contentlayer',
-    author: 'CodeBucks',
-    headerTitle: 'Next.js Blog',
-    description: 'A blog created with Next.js, Tailwind.css and contentlayer.',
-    language: 'en-us',
+    title: 'Blog Cá Nhân - Chia sẻ kiến thức và trải nghiệm',
+    author: 'Duyệt',
+    headerTitle: 'Blog Cá Nhân',
+    description: 'Blog cá nhân chia sẻ về công nghệ, lập trình và những trải nghiệm trong cuộc sống.',
+    language: 'vi-VN',
     theme: 'system', // system, dark or light
-    siteUrl: 'https://create-blog-with-nextjs.vercel.app', // your website URL
+    siteUrl: 'https://your-domain.com', // thay đổi thành domain của bạn
     siteLogo: '/logo.png',
     socialBanner: '/social-banner.png', // add social banner in the public folder
-    email: 'codebucks27@gmail.com', 
-    github: 'https://github.com/codebucks27',
-    twitter: 'https://twitter.com/code_bucks',
-    facebook: 'https://facebook.com',
-    youtube: 'https://youtube.com/codebucks',
-    linkedin: 'https://www.linkedin.com/in/codebucks/',
-    dribbble: 'https://www.dribbble.com',
-    locale: 'en-US',
+    email: 'your-email@gmail.com', // thay đổi email của bạn
+    github: 'https://github.com/your-username', // thay đổi GitHub của bạn
+    twitter: 'https://twitter.com/your-username', // thay đổi Twitter của bạn
+    facebook: 'https://facebook.com/your-profile', // thay đổi Facebook của bạn
+    youtube: 'https://youtube.com/@your-channel', // thay đổi YouTube của bạn
+    linkedin: 'https://www.linkedin.com/in/your-profile/', // thay đổi LinkedIn của bạn
+    dribbble: 'https://www.dribbble.com/your-profile', // thay đổi Dribbble của bạn
+    locale: 'vi-VN',
   }
   
   module.exports = siteMetadata
